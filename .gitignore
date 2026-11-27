@@ -1,0 +1,8 @@
+output/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+assets/_c_*
+test_*.mp3
